@@ -169,13 +169,18 @@ function ServiceDetailPage() {
                   </li>
                   <li className="flex gap-2.5">
                     <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-gold" aria-hidden="true" />
-                    <span>
+                    <a
+                      href={ADDRESS.mapsUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="hover:text-saffron-dark"
+                    >
                       {ADDRESS.lines[lang].map((l) => (
                         <span key={l} className="block">
                           {l}
                         </span>
                       ))}
-                    </span>
+                    </a>
                   </li>
                 </ul>
               </div>
@@ -270,13 +275,18 @@ function ServiceDetailPage() {
             <ul className="mt-5 space-y-4 text-sm text-body">
               <li className="flex gap-3">
                 <MapPin className="mt-0.5 h-5 w-5 shrink-0 text-gold" aria-hidden="true" />
-                <span>
+                <a
+                  href={ADDRESS.mapsUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-saffron-dark"
+                >
                   {ADDRESS.lines[lang].map((l) => (
                     <span key={l} className="block">
                       {l}
                     </span>
                   ))}
-                </span>
+                </a>
               </li>
               <li className="flex gap-3">
                 <Phone className="mt-0.5 h-5 w-5 shrink-0 text-gold" aria-hidden="true" />

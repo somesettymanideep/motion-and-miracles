@@ -60,13 +60,18 @@ function ContactPage() {
                   <h2 className="font-display text-base font-bold text-maroon">
                     {d.common.addressLabel}
                   </h2>
-                  <p className="mt-1 text-sm leading-relaxed text-body">
+                  <a
+                    href={ADDRESS.mapsUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="mt-1 block text-sm leading-relaxed text-body hover:text-saffron-dark"
+                  >
                     {ADDRESS.lines[lang].map((l) => (
                       <span key={l} className="block">
                         {l}
                       </span>
                     ))}
-                  </p>
+                  </a>
                 </div>
               </div>
             </Reveal>
@@ -137,16 +142,17 @@ function ContactPage() {
           <Reveal>
             <div className="overflow-hidden rounded-3xl border-2 border-gold bg-card shadow-warm">
               <iframe
-                title="Map — Krishnalanka, Vijayawada 520013"
-                src={`https://www.google.com/maps?q=${encodeURIComponent(ADDRESS.mapsQuery)}&output=embed`}
+                title="Map — Sri Vasishta Jyotishya Parishodhanalayam, Krishnalanka, Vijayawada 520013"
+                src={ADDRESS.mapsEmbedUrl}
                 loading="lazy"
+                allowFullScreen
                 referrerPolicy="no-referrer-when-downgrade"
                 className="h-[360px] w-full border-0 md:h-[420px]"
               />
             </div>
             <div className="mt-6 text-center">
               <a
-                href={`https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(ADDRESS.mapsQuery)}`}
+                href={ADDRESS.mapsDirectionsUrl}
                 target="_blank"
                 rel="noopener"
                 className="btn btn-saffron"

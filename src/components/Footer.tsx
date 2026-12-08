@@ -34,7 +34,7 @@ export function Footer() {
 
           <div className="mt-4">
             <a
-              href="https://maps.app.goo.gl/dGgAextgczAS92AS6"
+              href={ADDRESS.mapsUrl}
               target="_blank"
               rel="noopener noreferrer"
               className="group inline-flex items-center gap-3 rounded-xl border border-gold/50 bg-[#FFFDF7] p-2.5 shadow-sm transition hover:border-gold hover:shadow-md"
@@ -116,13 +116,18 @@ export function Footer() {
           <ul className="mt-4 space-y-3 text-sm text-cream/85">
             <li className="flex gap-2">
               <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-gold-light" aria-hidden="true" />
-              <span>
+              <a
+                href={ADDRESS.mapsUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:text-gold-light"
+              >
                 {ADDRESS.lines[lang].map((line) => (
                   <span key={line} className="block">
                     {line}
                   </span>
                 ))}
-              </span>
+              </a>
             </li>
             <li className="flex gap-2">
               <Phone className="mt-0.5 h-4 w-4 shrink-0 text-gold-light" aria-hidden="true" />

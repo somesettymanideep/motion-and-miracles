@@ -9,7 +9,11 @@ export const ADDRESS = {
     en: ["Door No. 41-20/1-55, Guntur Vari Veedhi,", "Krishnalanka, Vijayawada – 520013"],
     te: ["డోర్ నంబర్ 41-20/1-55, గుంటూరు వారి వీధి,", "కృష్ణలంక, విజయవాడ – 520013"],
   } as { en: string[]; te: string[] },
-  mapsQuery: "Krishnalanka, Vijayawada 520013",
+  mapsQuery: "16.5043889,80.6230000",
+  mapsEmbedUrl:
+    "https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3626.188815323965!2d80.62041087514527!3d16.50437738423966!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMTbCsDMwJzE1LjgiTiA4MMKwMzcnMjIuOCJF!5e1!3m2!1sen!2sin!4v1796734263955!5m2!1sen!2sin",
+  mapsUrl: "https://www.google.com/maps?q=16.5043889,80.6230000",
+  mapsDirectionsUrl: "https://www.google.com/maps/dir/?api=1&destination=16.5043889,80.6230000",
 };
 
 export const HOURS: Bi = {
